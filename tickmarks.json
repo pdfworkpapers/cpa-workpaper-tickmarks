@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://pdfworkpapers.com/accounting-tickmarks-pdf/",
+  "tickmarks": [
+    { "code": "CHECK_RED", "symbol": "✓", "color": "#DC2626", "shortcut": "1", "meaning": "Verified / agreed to source document" },
+    { "code": "CHECK_GREEN", "symbol": "✓", "color": "#059669", "shortcut": "2", "meaning": "Footed / included in calculator tape total" },
+    { "code": "FLAG", "symbol": "✗", "color": "#DC2626", "shortcut": "3", "meaning": "Exception / open reviewer follow-up" },
+    { "code": "FOOTED", "symbol": "F", "color": "#DC2626", "shortcut": "4", "meaning": "Column vertically footed and verified" },
+    { "code": "PRIOR_YEAR", "symbol": "PY", "color": "#2563EB", "shortcut": "5", "meaning": "Agreed to prior-year filed return or carryforward" },
+    { "code": "TRIAL_BALANCE", "symbol": "TB", "color": "#059669", "shortcut": "6", "meaning": "Tied to Trial Balance / General Ledger" },
+    { "code": "PBC", "symbol": "PBC", "color": "#7C3AED", "shortcut": null, "meaning": "Prepared By Client" },
+    { "code": "W2", "symbol": "W-2", "color": "#0F172A", "shortcut": null, "meaning": "Tied to Form W-2" }
+  ]
+}

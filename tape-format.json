@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "reference": "https://pdfworkpapers.com/pdf-calculator-tape/",
+  "example": {
+    "title": "1099-INT FOOTING",
+    "entries": [
+      { "op": "+", "value": 3420.5, "label": "Fidelity 1099-INT" },
+      { "op": "+", "value": 1875.25, "label": "Marcus 1099-INT" }
+    ],
+    "total": 5295.75
+  }
+}
